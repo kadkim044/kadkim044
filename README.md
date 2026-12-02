@@ -1,19 +1,22 @@
 ## Hi there 👋
 
-I'm **Hakim**, a university student passionate about programming and technology.
+I'm **Hakim**, a Computer Science & Physics student at Sorbonne Université interested in programming, technology, and Artificial Intelligence.
 
-I enjoy building projects, solving coding challenges, and learning new things every day.
+I enjoy building projects, solving problems, and continuously learning new things.
 
-My main interests are **Python**, **Java**, and **Web Development**. I'm constantly exploring new tools, frameworks, and technologies to improve my skills and become a better developer.
+### 💻 Technologies & Interests
 
-Most of my repositories are learning projects, experiments, and coding exercises that help me grow as a programmer.
+- **Languages:** Python, Java, JavaScript, C
+- **Web Development:** React
+- **Machine Learning & AI:** PyTorch, Deep Learning, Computer Vision
+- **Tools:** Git, FastAPI, Streamlit
 
-If you're interested in software development, feel free to explore my work and connect with me!
+### 🚀 What I'm up to
 
-### Fun Facts:
+- Building projects to improve my programming and software engineering skills.
+- Exploring Machine Learning and Deep Learning.
+- Learning new technologies and turning ideas into practical applications.
 
-* 🎓 University student
-* 💻 Passionate about Python, Java, and Web Development
-* 🚀 Always learning and building new projects
-* 📚 Enjoy solving programming challenges
-* 🌍 Curious about new technologies and software engineering
+### 🌱 Always learning, building, and improving!
+
+Feel free to explore my repositories and connect with me!
